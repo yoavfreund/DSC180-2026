@@ -4,6 +4,8 @@ Code: branch `q1-face-detector` at `4d1a7e4` (Andrew's re-split and native-detec
 Run on one Apple M5 Pro laptop, one setup at a time, so the ns timings are comparable to each other.
 Data: the new pooled split from `make_split.py` (seed 20261123). The test split was **not** touched.
 
+**Test-set results (scored 2026-12-04, same committed models): see [TEST_RESULTS.md](TEST_RESULTS.md).**
+
 Commands, in order:
 
 ```bash
