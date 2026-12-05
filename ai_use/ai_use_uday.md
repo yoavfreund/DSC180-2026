@@ -11,7 +11,7 @@ This file lists what the AI did, what I decided, and what I checked. Where the A
 1. **Earlier phase (original repo).** Help me build my part of the boosted detector: a coordinator in Python and weak learners in C, evaluation that keeps the test set out of every design decision, fixed-false-positive-rate scoring (faces are about 2% of the test set, so accuracy is the wrong metric), trained and post-hoc cascades, intensity normalization and data augmentation presets, and tests. I told the AI the test set must not influence design decisions, and I objected when the AI built things I had not asked for. After that it gave guidance when I asked "how do I" and wrote code only when I asked for a script.
 2. **New architecture (repo `DSC180-2026`, Andrew's agent-learner branch).** Explain how the system works (the coordinator, the bar ladder, the `scan` / `try_rules` / `submit_rule` tools, the audit split) and help me write and improve my agent's system prompt, `agents/prompts/uday.md`. My stated goal was "to generate and finetune the markdown file".
 3. **Running and debugging.** Get the pipeline running on my Mac (virtual environment, login and API key, test failures, a coordinator crash), and read the logs from my runs.
-4. **Report.** Write the Results and Discussion sections of the report, with figures, from the team's final results (`results.zip`) and the up-to-date repo (`Archive.zip`). The Methods and Conclusion sections are being written by a teammate. This file is also an AI deliverable I asked for.
+4. **Report.** Write the Results and Discussion sections of the report, with figures, from the team's final results (`results.zip`) and the up-to-date repo (`Archive.zip`). The Methods and Conclusion sections are being written by a teammate.
 
 ## 2. What the AI produced
 
@@ -26,6 +26,7 @@ This file lists what the AI did, what I decided, and what I checked. Where the A
 - I chose the direction at each step (which prompt to submit, which run to do next, what to ask the AI for). I ran every command on my own machine and pasted the outputs back; the AI did not run the full pipeline for me.
 - I ran the experiments. All numbers in the report come from the team's runs and test evaluation (`results.zip`, `FINAL_RESULTS.md`, `TEST_RESULTS.md`), not from the AI's own estimates.
 - The AI's recommendation to submit v1 over v2 was based on a tie. I made the choice.
+- I reviewed the results/discussion section of the paper produced, and made sure everything was factually correct, and double checked some parts with teammates for the same reason. I had titles and sentences altered to be more in place with a formal academic report.
 
 ## 4. Where the AI was wrong or overreached, and how it was fixed
 
